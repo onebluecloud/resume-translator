@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>简历模板 · resume-translator</title>
+<style>
+  :root{ --ink:#1a202c; --accent:#0f766e; --accent2:#0d9488; --sub:#64748b; --line:#e2e8f0; --tag:#f0fdfa; --tagink:#0f766e; }
+  *{ margin:0; padding:0; box-sizing:border-box; }
+  body{ font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",-apple-system,sans-serif;
+        color:var(--ink); font-size:13px; line-height:1.6; background:#eef0f2; -webkit-font-smoothing:antialiased; }
+  .tip{ max-width:210mm; margin:10px auto 0; text-align:center; color:#94a3b8; font-size:12px; }
+  .page{ width:210mm; min-height:297mm; margin:10px auto 24px; padding:16mm 16mm; background:#fff;
+         box-shadow:0 4px 24px rgba(15,23,42,.10); }
+
+  .hd{ display:flex; justify-content:space-between; align-items:flex-end;
+       border-bottom:2px solid var(--ink); padding-bottom:14px; }
+  .hd-l .name{ font-size:32px; font-weight:700; letter-spacing:2px; line-height:1; }
+  .hd-l .role{ margin-top:9px; font-size:15px; font-weight:600; color:var(--accent); letter-spacing:1px; }
+  .hd-r{ text-align:right; font-size:12px; color:var(--sub); line-height:1.95; }
+  .tagline{ margin-top:13px; font-size:13px; color:#475569; background:var(--tag);
+            border-left:3px solid var(--accent); padding:8px 13px; border-radius:0 5px 5px 0; }
+
+  .sec{ margin-top:21px; }
+  .sec-h{ display:flex; align-items:center; gap:9px; font-size:13px; font-weight:700;
+          color:var(--ink); letter-spacing:3px; }
+  .sec-h::before{ content:""; width:4px; height:15px; background:var(--accent); border-radius:2px; }
+  .sec-h::after{ content:""; flex:1; height:1px; background:var(--line); }
+
+  .item{ margin-top:12px; }
+  .item-top{ display:flex; justify-content:space-between; align-items:baseline; gap:10px; }
+  .item-title{ font-weight:700; font-size:13.5px; }
+  .item-org{ color:var(--sub); font-weight:400; font-size:12.5px; }
+  .item-date{ color:var(--sub); font-size:12px; white-space:nowrap; font-variant-numeric:tabular-nums; }
+
+  ul{ margin:8px 0 0; padding-left:0; list-style:none; }
+  li{ margin:5px 0; padding-left:17px; position:relative; }
+  li::before{ content:""; position:absolute; left:2px; top:9px; width:5px; height:5px; border-radius:50%; background:var(--accent2); }
+
+  .skills{ margin-top:9px; display:flex; flex-wrap:wrap; gap:7px; }
+  .sk{ background:var(--tag); color:var(--tagink); font-size:12px; padding:4px 11px; border-radius:5px; font-weight:500; }
+  .kw{ color:var(--sub); font-size:12px; margin-top:9px; }
+
+  @media print{
+    body{ background:#fff; } .tip{ display:none; }
+    .page{ margin:0; box-shadow:none; width:auto; min-height:auto; padding:0; }
+    @page{ size:A4; margin:13mm; }
+  }
+</style>
+</head>
+<body>
+<div class="tip">填好内容 → Ctrl/⌘ + P 存 PDF（控制一页纸）。单栏 · 文本可选中 · ATS 友好（此为阅读版；投 ATS 用纯文本版）。下方为 demo，替换成你自己的即可。</div>
+<div class="page">
+
+  <div class="hd">
+    <div class="hd-l">
+      <div class="name">张 XX</div>
+      <div class="role">内容运营</div>
+    </div>
+    <div class="hd-r">138-XXXX-XXXX<br>zhangxx@example.com<br>杭州</div>
+  </div>
+  <div class="tagline">3 年内容运营 ｜ 公众号 0→1.6 万粉 ｜ 私域 + 小红书全渠道</div>
+
+  <div class="sec">
+    <div class="sec-h">工作经历</div>
+    <div class="item">
+      <div class="item-top">
+        <div><span class="item-title">内容运营</span> <span class="item-org">· 某女装电商（DTC，月销百万级，内容一人全链路）</span></div>
+        <div class="item-date">2023.06 – 2026.06</div>
+      </div>
+      <ul>
+        <li>独立运营荒废的公众号，入职首年粉丝从 4000 增长至 16000（+300%），单篇阅读从约 200 做到稳定 1500-2000。</li>
+        <li>自建含 5 个维度的选题打分表替代"拍脑袋选题"，沉淀可复制爆款方法，累计产出 4 篇万阅读+ 笔记（最高 3.2 万）。</li>
+        <li>设计私域线索分层承接机制：搭建公众号企微（企业微信）引流路径，沉淀 600+ 客户并按意向分层，向销售持续输出高意向线索。</li>
+        <li>入职第二年从 0 搭建公司小红书账号，半年独立产出 30+ 篇笔记、3 篇进入分类页、涨粉 5000+。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="sec">
+    <div class="sec-h">教育背景</div>
+    <div class="item">
+      <div class="item-top">
+        <div><span class="item-title">XX 大学</span> <span class="item-org">· 汉语言文学 · 本科</span></div>
+        <div class="item-date">2016.09 – 2020.06</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="sec">
+    <div class="sec-h">技能</div>
+    <div class="skills">
+      <span class="sk">私域运营</span><span class="sk">企微 SOP</span><span class="sk">SCRM</span><span class="sk">用户增长</span><span class="sk">数据驱动选题</span><span class="sk">小红书种草</span><span class="sk">KOC/KOL</span><span class="sk">公众号运营</span><span class="sk">爆款打造</span><span class="sk">内容数据复盘</span>
+    </div>
+    <div class="kw">GMV · CVR · 转化率 · A/B 测试</div>
+  </div>
+
+</div>
+</body>
+</html>
